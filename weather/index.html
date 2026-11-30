@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>☀ WeatherNow</h1>
+      <p>Weather forecast for your city</p>
+    </header>
+
+    <div class="search-box">
+      <input type="text" id="cityInput"
+        placeholder="Enter city name...">
+      <button onclick="getWeather()">Search</button>
+    </div>
+
+    <p id="error"></p>
+
+    <main class="weather-card">
+      <div class="location">
+        <h2 id="city">Ahmedabad</h2>
+        <p id="date">Loading date...</p>
+      </div>
+
+      <div class="weather-main">
+        <img id="weatherIcon" src=""
+          alt="Weather icon">
+        <h1 id="temperature">--°C</h1>
+        <p id="description">Weather condition</p>
+      </div>
+
+      <div class="weather-details">
+        <div class="detail">
+          <span>💧</span>
+          <h3 id="humidity">--%</h3>
+          <p>Humidity</p>
+        </div>
+
+        <div class="detail">
+          <span>🌬️</span>
+          <h3 id="wind">-- km/h</h3>
+          <p>Wind Speed</p>
+        </div>
+
+        <div class="detail">
+          <span>🌡️</span>
+          <h3 id="feels">--°C</h3>
+          <p>Feels Like</p>
+        </div>
+
+        <div class="detail">
+          <span>📊</span>
+          <h3 id="pressure">-- hPa</h3>
+          <p>Pressure</p>
+        </div>
+      </div>
+
+      <div class="sun-details">
+        <p>🌅 Sunrise: <span id="sunrise">--</span></p>
+        <p>🌇 Sunset: <span id="sunset">--</span></p>
+      </div>
+    </main>
+
+    <footer>
+      <p>Powered by OpenWeather API</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
